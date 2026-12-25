@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Контур — Захват экрана
+Comment=Снимки и запись экрана
+Exec=/usr/bin/php artisan native:run --no-dependencies -n
+Icon=camera-photo
+Terminal=false
+Categories=Utility;
